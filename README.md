@@ -5,16 +5,16 @@
 make.fun bounty entry by **aditisstillalive**: https://make.fun/bounty/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64
 
 [![make.fun bounty](https://make.fun/badge/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64.svg)](https://make.fun/bounty/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64)
-[![rank](https://make.fun/badge/aditisstillalive/mkfn-bus_excuse_b/rank.svg)](https://make.fun/bounty/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64)
-[![reward](https://make.fun/badge/aditisstillalive/mkfn-bus_excuse_b/reward.svg)](https://make.fun/bounty/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64)
+[![rank](https://make.fun/badge/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64/aditisstillalive/mkfn-bus_excuse_b/rank.svg)](https://make.fun/bounty/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64)
+[![reward](https://make.fun/badge/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64/aditisstillalive/mkfn-bus_excuse_b/reward.svg)](https://make.fun/bounty/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64)
 
 ## The entry
 
 `main.ts` is the bus itself, speaking in exactly one sentence:
 
-> "I was waving back at my own reflection in the wing mirror and blew right past your stop."
+> "Number 43 is laying over at the depot and I wanted her to see me run clean, so I didn't brake for anyone."
 
-One concrete detail (the wing mirror), the turn arriving before the line ends, and one sentence only — the bus's own excuse for driving right past your stop while you stood there waving.
+One concrete detail (the depot-bound Number 43), a petty motive (a crush on another bus showing off), the turn arriving before the line ends, and one sentence only — the bus's own excuse for driving right past your stop while you stood there waving.
 
 ## How to submit
 
